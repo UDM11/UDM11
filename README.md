@@ -65,6 +65,16 @@ open_for: Full-Stack / AI Engineering Roles, Collaborations & Open Source
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3>👥 <a href="https://github.com/UDM11/Portfolio">Portfolio</a></h3>
+      <p>A premium, dynamic developer portfolio and custom Content Management System (CMS) built with React TypeScript, FastAPI, and Supabase, fully deployed as a unified application.</p>
+      <p>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
       <h3>👥 <a href="https://github.com/UDM11/BCSITHub">BCSITHub</a></h3>
       <p>A premium, feature-rich academic portal for Pokhara University BCSIT students featuring study notes, past papers, an online code compiler, a CGPA calculator, and AI quiz tools.</p>
       <p>
@@ -74,6 +84,8 @@ open_for: Full-Stack / AI Engineering Roles, Collaborations & Open Source
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🚀 <a href="https://github.com/UDM11/WhatsappAutomationUsingChatGPT">WhatsappAutomationUsingChatGPT</a></h3>
       <p>WhatsApp auto-reply bot powered by ChatGPT, no API key needed. Built on the official Meta WhatsApp Business API.</p>
@@ -84,8 +96,6 @@ open_for: Full-Stack / AI Engineering Roles, Collaborations & Open Source
         <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>🚗 <a href="https://github.com/UDM11/Fast-and-Furious-Showroom">Fast-and-Furious-Showroom</a></h3>
       <p>Dynamic car showroom platform with vehicle listings, real-time availability, interactive user experience, and AI-powered chatbot assistance.</p>
@@ -94,16 +104,6 @@ open_for: Full-Stack / AI Engineering Roles, Collaborations & Open Source
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>👥 <a href="https://github.com/UDM11/Portfolio">Portfolio</a></h3>
-      <p>A premium, dynamic developer portfolio and custom Content Management System (CMS) built with React TypeScript, FastAPI, and Supabase, fully deployed as a unified application.</p>
-      <p>
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
       </p>
     </td>
   </tr>
