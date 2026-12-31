@@ -1,3 +1,13 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+
+# Python artifacts
 __pycache__/
 *.pyc
-.DS_Store
+*.pyo
+.env
